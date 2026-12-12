@@ -1,0 +1,6 @@
+{
+  "name": "Invoice Data Extractor",
+  "description": "Accounts-payable invoice and receipt extraction workbench with structured JSON validation, line-item sum auditing, inline editing, CSV export, and 15-layout accuracy benchmarking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
